@@ -1,0 +1,25 @@
+{
+    "Should run without failures": {
+        "content": [
+            {
+                "0": [
+                    "reads_son.bam.g.vcf:md5,b89c8e5374ebf1d22dfb0cbb42b31721"
+                ],
+                "1": [
+                    "reads_son.bam.g.vcf.idx:md5,0b3aefebf8e53d891d15763a2555f33a"
+                ],
+                "idx": [
+                    "reads_son.bam.g.vcf.idx:md5,0b3aefebf8e53d891d15763a2555f33a"
+                ],
+                "vcf": [
+                    "reads_son.bam.g.vcf:md5,b89c8e5374ebf1d22dfb0cbb42b31721"
+                ]
+            }
+        ],
+        "meta": {
+            "nf-test": "0.9.3",
+            "nextflow": "25.04.3"
+        },
+        "timestamp": "2025-11-17T20:44:09.214614757"
+    }
+}

@@ -1,0 +1,2 @@
+task_id	hash	native_id	name	status	exit	submit	duration	realtime	%cpu	peak_rss	peak_vmem	rchar	wchar
+1	7b/005a9c	50851	GATK_JOINTGENOTYPING	COMPLETED	0	2025-11-17 21:10:23.911	6.9s	6.3s	222.4%	483.2 MB	7.2 GB	117.6 MB	49.7 MB

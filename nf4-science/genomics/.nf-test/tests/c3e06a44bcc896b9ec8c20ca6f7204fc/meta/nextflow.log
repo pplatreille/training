@@ -1,0 +1,80 @@
+Nov-17 20:45:49.778 [main] DEBUG nextflow.cli.Launcher - $> nextflow -quiet -log /workspaces/training/nf4-science/genomics/.nf-test/tests/c3e06a44bcc896b9ec8c20ca6f7204fc/meta/nextflow.log run /workspaces/training/nf4-science/genomics/.nf-test-c3e06a44bcc896b9ec8c20ca6f7204fc.nf -c /workspaces/training/nf4-science/genomics/nextflow.config -c /workspaces/training/nf4-science/genomics/tests/nextflow.config -params-file /workspaces/training/nf4-science/genomics/.nf-test/tests/c3e06a44bcc896b9ec8c20ca6f7204fc/meta/params.json -ansi-log false -with-trace /workspaces/training/nf4-science/genomics/.nf-test/tests/c3e06a44bcc896b9ec8c20ca6f7204fc/meta/trace.csv -w /workspaces/training/nf4-science/genomics/.nf-test/tests/c3e06a44bcc896b9ec8c20ca6f7204fc/work
+Nov-17 20:45:49.881 [main] INFO  nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.04.3
+Nov-17 20:45:49.910 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/workspaces/.nextflow/plugins; core-plugins: nf-amazon@2.15.0,nf-azure@1.16.0,nf-cloudcache@0.4.3,nf-codecommit@0.2.3,nf-console@1.2.1,nf-google@1.21.0,nf-k8s@1.0.0,nf-tower@1.11.3,nf-wave@1.12.1
+Nov-17 20:45:49.951 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Nov-17 20:45:49.952 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Nov-17 20:45:49.956 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Nov-17 20:45:49.971 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Nov-17 20:45:50.000 [main] DEBUG nextflow.config.ConfigBuilder - Found config base: /workspaces/training/nf4-science/genomics/nextflow.config
+Nov-17 20:45:50.005 [main] DEBUG nextflow.config.ConfigBuilder - User config file: /workspaces/training/nf4-science/genomics/nextflow.config
+Nov-17 20:45:50.006 [main] DEBUG nextflow.config.ConfigBuilder - User config file: /workspaces/training/nf4-science/genomics/tests/nextflow.config
+Nov-17 20:45:50.008 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /workspaces/training/nf4-science/genomics/nextflow.config
+Nov-17 20:45:50.010 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /workspaces/training/nf4-science/genomics/nextflow.config
+Nov-17 20:45:50.011 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /workspaces/training/nf4-science/genomics/tests/nextflow.config
+Nov-17 20:45:50.054 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /workspaces/.nextflow/secrets/store.json
+Nov-17 20:45:50.059 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@4a03bb68] - activable => nextflow.secret.LocalSecretsProvider@4a03bb68
+Nov-17 20:45:50.087 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+Nov-17 20:45:50.562 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+Nov-17 20:45:50.574 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+Nov-17 20:45:50.635 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
+Nov-17 20:45:50.652 [main] INFO  nextflow.cli.CmdRun - Launching `/workspaces/training/nf4-science/genomics/.nf-test-c3e06a44bcc896b9ec8c20ca6f7204fc.nf` [reverent_boltzmann] DSL2 - revision: 3578cfab6c
+Nov-17 20:45:50.654 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Nov-17 20:45:50.654 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Nov-17 20:45:50.718 [main] DEBUG nextflow.Session - Session UUID: 0b3bfcc7-861d-4f42-8507-b8057ff8e0a6
+Nov-17 20:45:50.719 [main] DEBUG nextflow.Session - Run name: reverent_boltzmann
+Nov-17 20:45:50.719 [main] DEBUG nextflow.Session - Executor pool size: 4
+Nov-17 20:45:50.729 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Nov-17 20:45:50.737 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=12; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Nov-17 20:45:50.764 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 25.04.3 build 5949
+  Created: 02-06-2025 20:56 UTC (20:56 GMT)
+  System: Linux 6.8.0-1030-azure
+  Runtime: Groovy 4.0.26 on OpenJDK 64-Bit Server VM 21.0.6+7-LTS
+  Encoding: UTF-8 (UTF-8)
+  Process: 39241@codespaces-0e5803 [127.0.0.1]
+  CPUs: 4 - Mem: 15.6 GB (619.5 MB) - Swap: 0 (0)
+Nov-17 20:45:50.797 [main] DEBUG nextflow.Session - Work-dir: /workspaces/training/nf4-science/genomics/.nf-test/tests/c3e06a44bcc896b9ec8c20ca6f7204fc/work [ext2/ext3]
+Nov-17 20:45:50.798 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /workspaces/training/nf4-science/genomics/bin
+Nov-17 20:45:50.810 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Nov-17 20:45:50.821 [main] DEBUG nextflow.Session - Observer factory: DefaultObserverFactory
+Nov-17 20:45:50.832 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Nov-17 20:45:50.861 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Nov-17 20:45:50.871 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 5; maxThreads: 1000
+Nov-17 20:45:50.933 [main] DEBUG nextflow.Session - Session start
+Nov-17 20:45:50.937 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow started -- trace file: /workspaces/training/nf4-science/genomics/.nf-test/tests/c3e06a44bcc896b9ec8c20ca6f7204fc/meta/trace.csv
+Nov-17 20:45:51.514 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Nov-17 20:45:51.862 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Nov-17 20:45:51.863 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Nov-17 20:45:51.870 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Nov-17 20:45:51.879 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=4; memory=15.6 GB; capacity=4; pollInterval=100ms; dumpInterval=5m
+Nov-17 20:45:51.882 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Nov-17 20:45:51.915 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'SAMTOOLS_INDEX': maxForks=0; fair=false; array=0
+Nov-17 20:45:52.013 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Nov-17 20:45:52.013 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Nov-17 20:45:52.014 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'GATK_HAPLOTYPECALLER': maxForks=0; fair=false; array=0
+Nov-17 20:45:52.086 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: GATK_HAPLOTYPECALLER, SAMTOOLS_INDEX
+Nov-17 20:45:52.089 [main] DEBUG nextflow.Session - Igniting dataflow network (4)
+Nov-17 20:45:52.090 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > SAMTOOLS_INDEX
+Nov-17 20:45:52.090 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > GATK_HAPLOTYPECALLER
+Nov-17 20:45:52.091 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_79c1effd87b00fae: /workspaces/training/nf4-science/genomics/modules/gatk/haplotypecaller/main.nf
+  Script_947e49a79fabfc77: /workspaces/training/nf4-science/genomics/.nf-test-c3e06a44bcc896b9ec8c20ca6f7204fc.nf
+  Script_097eadebd7ac143a: /workspaces/training/nf4-science/genomics/modules/samtools/index/main.nf
+Nov-17 20:45:52.091 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Nov-17 20:45:52.091 [main] DEBUG nextflow.Session - Session await
+Nov-17 20:45:52.292 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-17 20:45:52.294 [Task submitter] INFO  nextflow.Session - [5a/fa88d2] Submitted process > SAMTOOLS_INDEX
+Nov-17 20:45:52.686 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: SAMTOOLS_INDEX; status: COMPLETED; exit: 0; error: -; workDir: /workspaces/training/nf4-science/genomics/.nf-test/tests/c3e06a44bcc896b9ec8c20ca6f7204fc/work/5a/fa88d2830460c68be0431519461e3f]
+Nov-17 20:45:52.687 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=12; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Nov-17 20:45:52.746 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Nov-17 20:45:52.747 [Task submitter] INFO  nextflow.Session - [87/8c1d6d] Submitted process > GATK_HAPLOTYPECALLER
+Nov-17 20:45:56.878 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 2; name: GATK_HAPLOTYPECALLER; status: COMPLETED; exit: 0; error: -; workDir: /workspaces/training/nf4-science/genomics/.nf-test/tests/c3e06a44bcc896b9ec8c20ca6f7204fc/work/87/8c1d6d3dc01096730616e067838809]
+Nov-17 20:45:56.885 [main] DEBUG nextflow.Session - Session await > all processes finished
+Nov-17 20:45:56.978 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Nov-17 20:45:56.978 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Nov-17 20:45:56.981 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'TaskFinalizer' shutdown completed (hard=false)
+Nov-17 20:45:56.993 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=2; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=3.7s; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=1; peakCpus=1; peakMemory=0; ]
+Nov-17 20:45:56.993 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow completed -- saving trace file
+Nov-17 20:45:56.999 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Nov-17 20:45:57.012 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'FileTransfer' shutdown completed (hard=false)
+Nov-17 20:45:57.012 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

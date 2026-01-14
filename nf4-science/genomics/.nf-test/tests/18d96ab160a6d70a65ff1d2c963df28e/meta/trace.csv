@@ -1,0 +1,3 @@
+task_id	hash	native_id	name	status	exit	submit	duration	realtime	%cpu	peak_rss	peak_vmem	rchar	wchar
+1	5b/069bc2	43015	SAMTOOLS_INDEX	COMPLETED	0	2025-11-17 20:52:53.492	425ms	13ms	100.0%	3.2 MB	4.6 MB	712.2 KB	347 B
+2	22/42ad6e	43056	GATK_HAPLOTYPECALLER	COMPLETED	0	2025-11-17 20:52:53.990	4.2s	3.8s	277.9%	399.4 MB	7.1 GB	50.2 MB	1.2 MB

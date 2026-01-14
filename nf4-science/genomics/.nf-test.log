@@ -1,0 +1,14 @@
+Nov-17 21:10:18.508 [main] INFO  com.askimed.nf.test.App - nf-test 0.9.3
+Nov-17 21:10:18.527 [main] INFO  com.askimed.nf.test.App - Arguments: [test, modules/gatk/jointgenotyping/tests/main.nf.test]
+Nov-17 21:10:19.439 [main] INFO  com.askimed.nf.test.App - Nextflow Version: 25.04.3
+Nov-17 21:10:19.441 [main] INFO  com.askimed.nf.test.commands.RunTestsCommand - Load config from file /workspaces/training/nf4-science/genomics/nf-test.config...
+Nov-17 21:10:19.931 [main] INFO  com.askimed.nf.test.lang.dependencies.DependencyResolver - Loaded 21 files from directory /workspaces/training/nf4-science/genomics in 0.081 sec
+Nov-17 21:10:19.932 [main] INFO  com.askimed.nf.test.lang.dependencies.DependencyResolver - Found 1 files containing tests.
+Nov-17 21:10:19.933 [main] DEBUG com.askimed.nf.test.lang.dependencies.DependencyResolver - Found files: [/workspaces/training/nf4-science/genomics/modules/gatk/jointgenotyping/tests/main.nf.test]
+Nov-17 21:10:20.149 [main] INFO  com.askimed.nf.test.commands.RunTestsCommand - Found 1 tests to execute.
+Nov-17 21:10:20.150 [main] INFO  com.askimed.nf.test.core.TestExecutionEngine - Started test plan
+Nov-17 21:10:20.150 [main] INFO  com.askimed.nf.test.core.TestExecutionEngine - Running testsuite 'Test Process GATK_JOINTGENOTYPING' from file '/workspaces/training/nf4-science/genomics/modules/gatk/jointgenotyping/tests/main.nf.test'.
+Nov-17 21:10:20.151 [main] INFO  com.askimed.nf.test.core.TestExecutionEngine - Run test 'b714d6b8: Should call trio's joint genotype correctly'. type: com.askimed.nf.test.lang.process.ProcessTest
+Nov-17 21:10:31.060 [main] INFO  com.askimed.nf.test.core.TestExecutionEngine - Test 'b714d6b8: Should call trio's joint genotype correctly' finished. status: PASSED
+Nov-17 21:10:31.062 [main] INFO  com.askimed.nf.test.core.TestExecutionEngine - Testsuite 'Test Process GATK_JOINTGENOTYPING' finished. snapshot file: false, skipped tests: false, failed tests: false
+Nov-17 21:10:31.062 [main] INFO  com.askimed.nf.test.core.TestExecutionEngine - Executed 1 tests. 0 tests failed. Done!
